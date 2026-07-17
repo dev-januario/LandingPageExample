@@ -1,0 +1,179 @@
+/* ============================================
+   ALYSSON JANUÁRIO — responsive.css
+   Mobile first: ajustes para telas maiores e menores
+   ============================================ */
+
+/* =====================
+   ATÉ 1024px — TABLET
+   ===================== */
+@media (max-width: 1024px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: var(--space-12);
+    }
+
+    .hero-visual {
+        order: -1;
+    }
+
+    .mockup-browser {
+        transform: none;
+        max-width: 480px;
+        margin-inline: auto;
+    }
+
+    .contexto-grid,
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: var(--space-10);
+    }
+
+    .sobre-list {
+        text-align: left;
+        max-width: 420px;
+        margin-inline: auto;
+        margin-top: var(--space-6);
+    }
+}
+
+/* =====================
+   ATÉ 900px — NAVEGAÇÃO MOBILE
+   ===================== */
+@media (max-width: 900px) {
+    .navbar-nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+/* =====================
+   ATÉ 480px — EVITA OVERFLOW NA NAVBAR
+   ===================== */
+@media (max-width: 480px) {
+    .navbar-cta .btn {
+        display: none;
+    }
+}
+
+/* =====================
+   ATÉ 768px
+   ===================== */
+@media (max-width: 768px) {
+    .section {
+        padding-block: var(--space-16);
+    }
+
+    .section-header {
+        margin-bottom: var(--space-10);
+    }
+
+    .hero-title {
+        font-size: var(--text-4xl);
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-stats {
+        justify-content: space-between;
+        gap: var(--space-4);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contexto-grid,
+    .features-grid,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pricing-amount {
+        font-size: 3.5rem;
+    }
+}
+
+/* =====================
+   ATÉ 425px — MOBILE
+   ===================== */
+@media (max-width: 425px) {
+    .container {
+        padding-inline: var(--space-4);
+    }
+
+    .hero-title {
+        font-size: var(--text-3xl);
+    }
+
+    .section-title {
+        font-size: var(--text-2xl);
+    }
+
+    .navbar-logo-text .brand-sub {
+        display: none;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        row-gap: var(--space-4);
+    }
+
+    .pricing-card {
+        padding: var(--space-6);
+    }
+}
+
+/* =====================
+   ATÉ 375px
+   ===================== */
+@media (max-width: 375px) {
+    .hero-badge {
+        font-size: var(--text-xs);
+    }
+
+    .pricing-amount {
+        font-size: 3rem;
+    }
+}
+
+/* =====================
+   1280px+ — DESKTOP GRANDE
+   ===================== */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+/* =====================
+   1536px+ — ULTRAWIDE
+   ===================== */
+@media (min-width: 1536px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero-title {
+        font-size: 4.25rem;
+    }
+}

@@ -1,0 +1,47 @@
+/* ============================================
+   ALYSSON JANUÁRIO — animations.css
+   Reveal on scroll e microinterações
+   ============================================ */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-zoom {
+    transform: scale(0.92);
+}
+
+.reveal-zoom.is-visible {
+    transform: scale(1);
+}
+
+.reveal-delay-1.is-visible {
+    transition-delay: 80ms;
+}
+
+.reveal-delay-2.is-visible {
+    transition-delay: 160ms;
+}
+
+.reveal-delay-3.is-visible {
+    transition-delay: 240ms;
+}
+
+.reveal-delay-4.is-visible {
+    transition-delay: 320ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
