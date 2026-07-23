@@ -9,29 +9,37 @@
    VARIÁVEIS CSS
    ===================== */
 :root {
-    /* Paleta */
-    --color-primary: #6D5DFC;
-    --color-primary-dark: #4F3FE0;
-    --color-primary-light: #8B7CFD;
-    --color-whatsapp: #25D366;
-    --color-whatsapp-dark: #1DA851;
-    --color-maps: #EA4335;
+    color-scheme: light;
 
-    --color-bg: #FFFFFF;
+    /* Paleta — Azul & Cyan High-Tech */
+    --color-primary: #2563EB;
+    --color-primary-dark: #1D4ED8;
+    --color-primary-light: #3B82F6;
+    --color-accent: #0EA5E9;
+    --color-accent-light: #38BDF8;
+    --color-cta: #2563EB;
+    --color-cta-dark: #1D4ED8;
+    --color-on-cta: #FFFFFF;
+
+    --color-bg: #F8FAFC;
     --color-bg-elevated: #FFFFFF;
-    --color-bg-soft: #F6F6FB;
+    --color-bg-soft: #F1F5F9;
     --color-bg-card: #FFFFFF;
 
-    --color-text: #12121A;
-    --color-text-muted: #5B5F70;
-    --color-text-dim: #8A8FA0;
+    --color-text: #0F172A;
+    --color-text-muted: #475569;
+    --color-text-dim: #64748B;
 
     --color-white: #ffffff;
-    --color-border: rgba(18, 18, 26, 0.08);
-    --color-border-strong: rgba(18, 18, 26, 0.14);
+    --color-border: rgba(37, 99, 235, 0.12);
+    --color-border-strong: rgba(37, 99, 235, 0.22);
 
-    --gradient-brand: linear-gradient(135deg, #6D5DFC 0%, #4F7CFF 100%);
-    --gradient-glow: radial-gradient(circle, rgba(109, 93, 252, 0.16) 0%, rgba(109, 93, 252, 0) 70%);
+    --navbar-bg: rgba(248, 250, 252, 0.82);
+
+    --gradient-brand: linear-gradient(135deg, #2563EB 0%, #06B6D4 100%);
+    --gradient-brand-strong: linear-gradient(135deg, #1D4ED8 0%, #0EA5E9 100%);
+    --gradient-glow: radial-gradient(circle, rgba(37, 99, 235, 0.22) 0%, rgba(6, 182, 212, 0) 70%);
+    --gradient-surface: linear-gradient(180deg, rgba(37, 99, 235, 0.06) 0%, rgba(6, 182, 212, 0) 100%);
 
     /* Tipografia */
     --font-heading: 'Space Grotesk', 'Inter', -apple-system, sans-serif;
@@ -72,11 +80,11 @@
     --radius-full: 9999px;
 
     /* Sombras */
-    --shadow-sm: 0 1px 3px rgba(18, 18, 26, 0.08);
-    --shadow-md: 0 8px 24px rgba(18, 18, 26, 0.10);
-    --shadow-lg: 0 20px 60px rgba(18, 18, 26, 0.14);
-    --shadow-brand: 0 8px 32px rgba(109, 93, 252, 0.25);
-    --shadow-whatsapp: 0 8px 24px rgba(37, 211, 102, 0.28);
+    --shadow-sm: 0 2px 6px rgba(37, 99, 235, 0.06);
+    --shadow-md: 0 10px 30px rgba(37, 99, 235, 0.10);
+    --shadow-lg: 0 20px 60px rgba(37, 99, 235, 0.15);
+    --shadow-brand: 0 8px 32px rgba(37, 99, 235, 0.28);
+    --shadow-cta: 0 10px 30px rgba(37, 99, 235, 0.35);
 
     /* Transições */
     --transition-fast: 150ms ease;
@@ -85,6 +93,39 @@
     --transition-bounce: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
 
     --navbar-height: 76px;
+}
+
+/* =====================
+   TEMA ESCURO
+   ===================== */
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-bg: #050B14;
+    --color-bg-elevated: #0B1326;
+    --color-bg-soft: #09101F;
+    --color-bg-card: #0F1A30;
+
+    --color-text: #F1F5F9;
+    --color-text-muted: #94A3B8;
+    --color-text-dim: #64748B;
+
+    --color-primary-light: #60A5FA;
+    --color-accent-light: #38BDF8;
+
+    --color-border: rgba(59, 130, 246, 0.18);
+    --color-border-strong: rgba(59, 130, 246, 0.32);
+
+    --navbar-bg: rgba(5, 11, 20, 0.82);
+
+    --gradient-glow: radial-gradient(circle, rgba(59, 130, 246, 0.32) 0%, rgba(6, 182, 212, 0) 70%);
+    --gradient-surface: linear-gradient(180deg, rgba(59, 130, 246, 0.10) 0%, rgba(6, 182, 212, 0) 100%);
+
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.65);
+    --shadow-brand: 0 8px 32px rgba(37, 99, 235, 0.50);
+    --shadow-cta: 0 10px 30px rgba(37, 99, 235, 0.50);
 }
 
 /* =====================
@@ -125,6 +166,7 @@ body {
     line-height: 1.6;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
+    transition: background var(--transition-base), color var(--transition-base);
 }
 
 img,

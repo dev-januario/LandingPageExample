@@ -101,6 +101,53 @@
     });
 
     /* =====================
+       ALTERAÇÃO DE TEMA (CLARO / ESCURO)
+       ===================== */
+    const themeBtn = document.querySelector('.theme-toggle');
+
+    function setTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        try {
+            localStorage.setItem('theme', theme);
+        } catch (e) { /* noop */ }
+    }
+
+    if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+            const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            setTheme(nextTheme);
+        });
+    }
+
+    /* =====================
+       CATÁLOGO INTERATIVO (FILTRAGEM DEMO)
+       ===================== */
+    const catalogTabs = document.querySelectorAll('.catalog-tab');
+    const catalogCards = document.querySelectorAll('.catalog-card');
+
+    if (catalogTabs.length && catalogCards.length) {
+        catalogTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                catalogTabs.forEach((t) => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const filter = tab.dataset.filter;
+
+                catalogCards.forEach((card) => {
+                    const category = card.dataset.category;
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'flex';
+                        card.classList.add('is-visible');
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    }
+
+    /* =====================
        ANO DINÂMICO NO FOOTER
        ===================== */
     const yearEl = document.getElementById('year');

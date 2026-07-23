@@ -23,7 +23,8 @@
     }
 
     .contexto-grid,
-    .features-grid {
+    .features-grid,
+    .catalog-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -99,7 +100,8 @@
 
     .contexto-grid,
     .features-grid,
-    .steps-grid {
+    .steps-grid,
+    .catalog-grid {
         grid-template-columns: 1fr;
     }
 

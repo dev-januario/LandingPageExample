@@ -6,29 +6,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO & Meta Tags -->
-    <title>Alysson Januário | Landing Pages para o Google Maps</title>
+    <title>Alysson Januário | Sites de Catálogo Digitais & Landing Pages para Empresas</title>
     <meta name="description"
-        content="Sua empresa aparece no Google Maps mas não tem site? Eu crio landing pages profissionais e responsivas para negócios locais por R$200, prontas em até 2 dias úteis.">
+        content="Criação de sites de catálogo digitais sob medida para empresas apresentarem seus produtos e serviços com autoridade. Design moderno em azul & cyan, responsivo e feito para gerar vendas no WhatsApp.">
     <meta name="keywords"
-        content="landing page para google maps, site para google meu negócio, criação de site para empresa, desenvolvedor web franca sp, landing page barata, site profissional pequenas empresas">
+        content="site de catálogo para empresas, catálogo online b2b, criação de landing page pj, desenvolvedor web, site para produtos e serviços, catálogo digital whatsapp">
     <meta name="author" content="Alysson de Oliveira Januário David">
-    <meta name="theme-color" content="#6D5DFC">
+    <meta name="theme-color" content="#2563EB">
     <link rel="canonical" href="https://landing-page-example-alysson.vercel.app/">
 
     <!-- Open Graph / Redes Sociais -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Landing Pages para o Google Maps | Alysson Januário">
+    <meta property="og:title" content="Sites de Catálogo Digitais para Empresas | Alysson Januário">
     <meta property="og:description"
-        content="Transforme visualizações do Google Maps em clientes. Landing page profissional, responsiva e no ar em até 2 dias úteis, por R$200.">
+        content="Apresente seus produtos em um catálogo digital interativo, moderno e responsivo — projetado para fechar mais vendas no WhatsApp.">
     <meta property="og:url" content="https://landing-page-example-alysson.vercel.app/">
     <meta property="og:image" content="./assets/images/alysson-foto.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Landing Pages para o Google Maps | Alysson Januário">
+    <meta name="twitter:title" content="Sites de Catálogo Digitais para Empresas | Alysson Januário">
     <meta name="twitter:description"
-        content="Sua empresa aparece no Google Maps mas não tem site? Eu resolvo isso por R$200, em até 2 dias úteis.">
+        content="Catálogo sob medida para sua empresa vender mais. Design de alta conversão, responsivo e pronto em até 48h.">
     <meta name="twitter:image" content="./assets/images/alysson-foto.jpg">
 
     <!-- Stylesheets -->
@@ -48,30 +48,43 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "Criação de landing page",
+    "serviceType": "Criação de site de catálogo profissional para empresas",
     "provider": {
       "@type": "Person",
       "name": "Alysson de Oliveira Januário David",
-      "jobTitle": "Desenvolvedor Web",
+      "jobTitle": "Desenvolvedor Web / Luizalabs",
       "url": "https://alysson-januario-dev.vercel.app",
       "sameAs": [
+        "https://www.instagram.com/alysson.januario.dev",
         "https://www.linkedin.com/in/alysson-januario-dev",
         "https://github.com/dev-januario"
       ]
     },
     "areaServed": {
-      "@type": "City",
-      "name": "Franca"
+      "@type": "Country",
+      "name": "Brasil"
     },
     "offers": {
       "@type": "Offer",
       "priceCurrency": "BRL",
       "price": "200.00",
-      "description": "Landing page profissional e responsiva, com entrada de R$50 para iniciar o desenvolvimento."
+      "description": "Site de catálogo digital sob medida com entrada de R$50 e pagamento final de R$150 apenas após a aprovação do projeto."
     },
-    "description": "Criação de landing pages profissionais para empresas que aparecem no Google Maps, facilitando a divulgação de produtos, serviços e formas de contato."
+    "description": "Criação de sites de catálogo sob medida para empresas (PJ) apresentarem produtos e serviços de forma profissional e com alta conversão no WhatsApp."
   }
   </script>
+
+    <!-- Prevenção de flash de tema incorreto -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = stored || (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) { /* noop */ }
+        })();
+    </script>
 </head>
 
 <body>
@@ -81,27 +94,43 @@
     <header id="navbar">
         <div class="container navbar-inner">
             <a href="#hero" class="navbar-logo">
-                <img class="navbar-logo-mark" src="./assets/images/alysson-foto.jpg"
-                    alt="Foto de Alysson de Oliveira Januário David" width="40" height="40" loading="eager"
-                    decoding="async">
+                <span>
+                    <img src="./assets/images/alysson-foto.jpg" alt="Foto de Alysson de Oliveira Januário David"
+                        width="45" style="border-radius: 20px;">
+                </span>
                 <div class="navbar-logo-text">
-                    <span class="brand-name">Alysson Januário</span>
-                    <span class="brand-sub">Desenvolvedor Web</span>
+                    <span class="brand-name">Alysson O Januário D</span>
+                    <span class="brand-sub">Catálogos Digitais PJ</span>
                 </div>
             </a>
 
             <nav class="navbar-nav" aria-label="Navegação principal">
-                <a href="#servico" data-section="servico">O que você recebe</a>
+                <a href="#beneficios" data-section="beneficios">Por que Catálogo?</a>
+                <a href="#catalogo-demo" data-section="catalogo-demo">Catálogo Vivo</a>
                 <a href="#como-funciona" data-section="como-funciona">Como funciona</a>
-                <a href="#portfolio" data-section="portfolio">Portfólio</a>
+                <a href="#portfolio" data-section="portfolio">Projetos</a>
                 <a href="#oferta" data-section="oferta">Investimento</a>
                 <a href="#faq" data-section="faq">Dúvidas</a>
             </nav>
 
             <div class="navbar-cta">
-                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Vi%20sua%20landing%20page%20e%20quero%20colocar%20minha%20empresa%20no%20Google%20Maps%20com%20um%20site%20profissional."
+                <button class="theme-toggle" type="button" aria-label="Alternar tema claro e escuro">
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 9 1 1-9-9Z" />
+                    </svg>
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                </button>
+                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20um%20site%20de%20cat%C3%A1logo%20digital%20personalizado%20para%20minha%20empresa."
                     target="_blank" rel="noopener" class="btn btn-primary btn-sm reveal reveal-zoom">
-                    Falar no WhatsApp
+                    Solicitar Catálogo
                 </a>
                 <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
                     <span></span>
@@ -111,16 +140,18 @@
             </div>
         </div>
 
-        <!-- Mobile Menu -->
+        <!-- Menu Mobile -->
         <div class="mobile-menu" id="mobile-menu">
-            <a href="#servico">O que você recebe</a>
+            <a href="#beneficios">Por que Catálogo?</a>
+            <a href="#catalogo-demo">Catálogo Vivo</a>
             <a href="#como-funciona">Como funciona</a>
-            <a href="#portfolio">Portfólio</a>
+            <a href="#portfolio">Projetos</a>
             <a href="#oferta">Investimento</a>
             <a href="#faq">Dúvidas</a>
             <div class="mobile-cta">
-                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Vi%20sua%20landing%20page%20e%20quero%20colocar%20minha%20empresa%20no%20Google%20Maps%20com%20um%20site%20profissional."
-                    target="_blank" rel="noopener" class="btn btn-primary">Falar no WhatsApp</a>
+                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20um%20site%20de%20cat%C3%A1logo%20digital%20personalizado%20para%20minha%20empresa."
+                    target="_blank" rel="noopener" class="btn btn-primary" style="color: white;">Solicitar Orçamento no
+                    WhatsApp</a>
             </div>
         </div>
     </header>
@@ -133,24 +164,22 @@
                 <div class="hero-content">
                     <div class="hero-badge reveal">
                         <span class="dot"></span>
-                        Desenvolvedor Web · Franca/SP
+                        Catálogos Digitais de Alta Conversão · Para Empresas (PJ)
                     </div>
 
                     <h1 id="hero-title" class="hero-title reveal reveal-delay-1">
-                        Sua empresa aparece no <span class="highlight">Google Maps</span>.<br>
-                        Mas ainda não tem um site pra provar isso.
+                        Transforme seus produtos em um <span class="highlight">Catálogo Digital de Vendas.</span>
                     </h1>
 
                     <p class="hero-subtitle reveal reveal-delay-2">
-                        Eu crio landing pages profissionais e responsivas para negócios locais,
-                        com link pronto para adicionar ao seu perfil do Google Maps.
-                        Mais credibilidade, mais contato, mais clientes.
+                        Apresente seus produtos e serviços com credibilidade máxima. Desenvolvemos sites de catálogo
+                        100% personalizados para a sua empresa vender mais e fechar pedidos diretos no WhatsApp.
                     </p>
 
                     <div class="hero-actions reveal reveal-delay-3">
-                        <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20uma%20landing%20page%20para%20minha%20empresa."
+                        <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20um%20site%20de%20cat%C3%A1logo%20sob%20medida%20para%20a%20minha%20empresa."
                             target="_blank" rel="noopener" class="btn btn-primary btn-lg">
-                            Quero minha landing page
+                            Criar Catálogo da Minha Empresa
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" aria-hidden="true">
@@ -158,23 +187,23 @@
                                 <path d="m12 5 7 7-7 7"></path>
                             </svg>
                         </a>
-                        <a href="#portfolio" class="btn btn-outline btn-lg">
-                            Ver projeto entregue
+                        <a href="#catalogo-demo" class="btn btn-outline btn-lg">
+                            Ver Demonstração Interativa
                         </a>
                     </div>
 
                     <div class="hero-stats reveal reveal-delay-4">
                         <div class="hero-stat">
-                            <div class="hero-stat-value">R$200</div>
-                            <div class="hero-stat-label">Investimento único</div>
+                            <div class="hero-stat-value">+5</div>
+                            <div class="hero-stat-label">Projetos no Ar</div>
                         </div>
                         <div class="hero-stat">
-                            <div class="hero-stat-value">2 dias</div>
-                            <div class="hero-stat-label">Prazo de entrega</div>
+                            <div class="hero-stat-value">48 horas</div>
+                            <div class="hero-stat-label">Prazo Médio de Entrega</div>
                         </div>
                         <div class="hero-stat">
                             <div class="hero-stat-value">100%</div>
-                            <div class="hero-stat-label">Responsiva</div>
+                            <div class="hero-stat-label">Personalizado p/ sua Marca</div>
                         </div>
                     </div>
                 </div>
@@ -183,16 +212,11 @@
                     <div class="mockup-browser">
                         <div class="mockup-browser-bar">
                             <span></span><span></span><span></span>
-                            <div class="mockup-browser-url">suaempresa.com.br</div>
+                            <div class="mockup-browser-url">suaempresa.com.br/catalogo</div>
                         </div>
                         <div class="mockup-browser-body">
                             <div class="mockup-pin">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-                                    fill="currentColor">
-                                    <path
-                                        d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7 12 8 12s8-6.75 8-12c0-4.42-3.58-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
-                                </svg>
-                                <span>Sua empresa no Google Maps</span>
+                                <span>Catálogo Interativo PJ</span>
                             </div>
                             <div class="mockup-hero"></div>
                             <div class="mockup-line mockup-line-lg"></div>
@@ -203,7 +227,7 @@
                                 <div class="mockup-card"></div>
                             </div>
                             <div class="mockup-cta-row">
-                                <div class="mockup-btn mockup-btn-solid">WhatsApp</div>
+                                <div class="mockup-btn mockup-btn-solid">Pedir via WhatsApp</div>
                                 <div class="mockup-btn"></div>
                             </div>
                         </div>
@@ -212,18 +236,17 @@
             </div>
         </section>
 
-        <!-- PROBLEMA / CONTEXTO -->
-        <section id="contexto" class="section" aria-labelledby="contexto-title">
+        <!-- POR QUE TER UM CATÁLOGO DIGITAL -->
+        <section id="beneficios" class="section" aria-labelledby="beneficios-title">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">O problema</span>
-                    <h2 id="contexto-title" class="section-title">
-                        Aparecer no mapa não é o suficiente
+                    <span class="eyebrow">Diferencial Estratégico</span>
+                    <h2 id="beneficios-title" class="section-title">
+                        Por que sua empresa precisa de um Catálogo Digital sob medida?
                     </h2>
                     <p class="section-subtitle">
-                        Muitas empresas têm um ótimo perfil no Google Maps, mas nenhum lugar para
-                        apresentar produtos, serviços e formas de contato. Isso passa menos credibilidade
-                        e faz o cliente escolher o concorrente que tem um site.
+                        Seus clientes não querem perder tempo procurando informações espalhadas. Um catálogo online
+                        organizado passa confiança imediata e facilita a decisão de compra.
                     </p>
                 </div>
 
@@ -233,14 +256,14 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <path d="M12 9v4M12 17h.01" />
-                                <path
-                                    d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" />
+                                <rect x="2" y="7" width="20" height="14" rx="2" />
+                                <path d="M16 3H8l-2 4h12l-2-4Z" />
+                                <path d="M12 11v6M9 14h6" />
                             </svg>
                         </div>
-                        <h3>Sem site, sem confiança</h3>
-                        <p>Cliente pesquisa no Maps, não encontra site e assume que a empresa é
-                            informal ou desatualizada.</p>
+                        <h3>Vitrine Completa 24/7</h3>
+                        <p>Todos os seus produtos e serviços organizados de forma elegante, acessíveis a qualquer hora
+                            pelo cliente.</p>
                     </div>
 
                     <div class="contexto-item reveal reveal-delay-1">
@@ -248,13 +271,13 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10" />
-                                <path d="M12 6v6l4 2" />
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                <path d="m8 10 2 2 4-4" />
                             </svg>
                         </div>
-                        <h3>Contato demorado</h3>
-                        <p>Sem botões diretos de WhatsApp, telefone e localização, o cliente
-                            desiste antes de falar com você.</p>
+                        <h3>Vendas Diretas no WhatsApp</h3>
+                        <p>Botão de orçamento direto em cada item. O cliente escolhe no site e te chama no WhatsApp já
+                            sabendo o que quer.</p>
                     </div>
 
                     <div class="contexto-item reveal reveal-delay-2">
@@ -262,26 +285,145 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <rect x="3" y="4" width="18" height="16" rx="2" />
-                                <path d="M3 10h18M8 2v4M16 2v4" />
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                             </svg>
                         </div>
-                        <h3>Investimento alto em outro lugar</h3>
-                        <p>Agências cobram muito mais por algo que resolve o mesmo problema:
-                            mostrar sua empresa de forma profissional.</p>
+                        <h3>Autoridade de Grande Empresa</h3>
+                        <p>Design moderno em azul & cyan que eleva a percepção de valor da sua marca frente aos
+                            concorrentes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEMONSTRAÇÃO INTERATIVA DO PRODUTO (CATÁLOGO VIVO) -->
+        <section id="catalogo-demo" class="section section-soft" aria-labelledby="catalogo-demo-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Demonstração Interativa</span>
+                    <h2 id="catalogo-demo-title" class="section-title">Veja como o seu catálogo vai ficar</h2>
+                    <p class="section-subtitle">
+                        Experimente abaixo a navegação do catálogo. Ajustamos as categorias, cores e produtos para
+                        a realidade do seu negócio.
+                    </p>
+                </div>
+
+                <div class="catalog-demo-box reveal">
+                    <div class="catalog-header-bar">
+                        <div class="catalog-header-title">
+                            <span class="catalog-status-dot"></span>
+                            <strong>Catálogo Demonstração (Sua Empresa PJ)</strong>
+                        </div>
+                        <div class="catalog-tabs" role="tablist">
+                            <button class="catalog-tab active" data-filter="all" role="tab">Todos os Itens</button>
+                            <button class="catalog-tab" data-filter="eletronicos" role="tab">Eletrônicos</button>
+                            <button class="catalog-tab" data-filter="moda" role="tab">Moda & Estilo</button>
+                            <button class="catalog-tab" data-filter="servicos" role="tab">Serviços</button>
+                        </div>
+                    </div>
+
+                    <div class="catalog-grid">
+                        <!-- Card 1 -->
+                        <article class="catalog-card" data-category="eletronicos">
+                            <div class="catalog-card-media">
+                                <span class="catalog-card-badge">Novo</span>
+                                <div class="catalog-card-media-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" />
+                                        <line x1="8" y1="21" x2="16" y2="21" />
+                                        <line x1="12" y1="17" x2="12" y2="21" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="catalog-card-content">
+                                <h3 class="catalog-card-title">Kit Monitor Premium 4K</h3>
+                                <p class="catalog-card-desc">Ideal para escritórios e workstations. Alta resolução e
+                                    ergonomia.</p>
+                                <div class="catalog-card-footer">
+                                    <div class="catalog-card-price">
+                                        <span class="catalog-price-label">A partir de</span>
+                                        <span class="catalog-price-val">R$ 1.890</span>
+                                    </div>
+                                    <a href="https://wa.me/5516991753984?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Kit%20Monitor%20Premium%204K."
+                                        target="_blank" rel="noopener" class="catalog-card-action">Cotar via
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article class="catalog-card" data-category="moda">
+                            <div class="catalog-card-media">
+                                <span class="catalog-card-badge">Mais Vendido</span>
+                                <div class="catalog-card-media-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="catalog-card-content">
+                                <h3 class="catalog-card-title">Uniforme Corporativo Elegance</h3>
+                                <p class="catalog-card-desc">Tecido respirável de alta durabilidade para equipes
+                                    comerciais.</p>
+                                <div class="catalog-card-footer">
+                                    <div class="catalog-card-price">
+                                        <span class="catalog-price-label">Unidade a partir de</span>
+                                        <span class="catalog-price-val">R$ 120</span>
+                                    </div>
+                                    <a href="https://wa.me/5516991753984?text=Ol%C3%A1%21%20Quero%20or%C3%A7amento%20para%20Uniforme%20Corporativo."
+                                        target="_blank" rel="noopener" class="catalog-card-action">Cotar via
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article class="catalog-card" data-category="servicos">
+                            <div class="catalog-card-media">
+                                <span class="catalog-card-badge">Destaque</span>
+                                <div class="catalog-card-media-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="catalog-card-content">
+                                <h3 class="catalog-card-title">Consultoria de Processos</h3>
+                                <p class="catalog-card-desc">Diagnóstico de eficiência operacional e otimização para
+                                    PMEs.</p>
+                                <div class="catalog-card-footer">
+                                    <div class="catalog-card-price">
+                                        <span class="catalog-price-label">Sessão a partir de</span>
+                                        <span class="catalog-price-val">R$ 450</span>
+                                    </div>
+                                    <a href="https://wa.me/5516991753984?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Consultoria."
+                                        target="_blank" rel="noopener" class="catalog-card-action">Cotar via
+                                        WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- O QUE VOCÊ RECEBE -->
-        <section id="servico" class="section section-soft" aria-labelledby="servico-title">
+        <section id="servico" class="section" aria-labelledby="servico-title">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">A solução</span>
-                    <h2 id="servico-title" class="section-title">Tudo que sua landing page inclui</h2>
+                    <span class="eyebrow">Recursos Inclusos</span>
+                    <h2 id="servico-title" class="section-title">Tudo o que sua empresa precisa em um só lugar</h2>
                     <p class="section-subtitle">
-                        Uma página moderna, rápida e feita para converter visitantes do Google Maps em clientes.
+                        Seu site entregue com acabamento profissional de última geração, pronto para receber visitantes
+                        e fechar vendas.
                     </p>
                 </div>
 
@@ -291,12 +433,14 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <rect x="5" y="2" width="14" height="20" rx="2" />
-                                <path d="M12 18h.01" />
+                                <rect x="2" y="7" width="20" height="14" rx="2" />
+                                <path d="M16 3H8l-2 4h12l-2-4Z" />
+                                <path d="M9 12h6" />
                             </svg>
                         </div>
-                        <h3>Design responsivo</h3>
-                        <p>Layout adaptado para celular, tablet e computador — onde seu cliente estiver.</p>
+                        <h3>Catálogo de Produtos Organizado</h3>
+                        <p>Categorias, especificações e imagens dispostas de forma clara e atraente para o seu comprador
+                            PJ.</p>
                     </article>
 
                     <article class="feature-card reveal reveal-delay-1">
@@ -304,11 +448,13 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                <path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4" />
+                                <circle cx="12" cy="12" r="3" />
                             </svg>
                         </div>
-                        <h3>Botão de WhatsApp</h3>
-                        <p>Contato direto e imediato, sem etapas a mais entre o cliente e você.</p>
+                        <h3>Identidade Azul & Cyan Personalizada</h3>
+                        <p>Degradês modernos, tipografia limpa e paleta ajustada com perfeição à logo da sua empresa.
+                        </p>
                     </article>
 
                     <article class="feature-card reveal reveal-delay-2">
@@ -316,13 +462,13 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <rect x="2" y="2" width="20" height="20" rx="5" />
-                                <circle cx="12" cy="12" r="4" />
-                                <path d="M17.5 6.5h.01" />
+                                <rect x="5" y="2" width="14" height="20" rx="2" />
+                                <path d="M12 18h.01" />
                             </svg>
                         </div>
-                        <h3>Redes sociais</h3>
-                        <p>Links para Instagram e outras redes, reforçando sua presença digital.</p>
+                        <h3>100% Responsivo e Rápido</h3>
+                        <p>Navegação fluida e ultrarrápida no celular, tablet e computador — sem travamentos ou quebras.
+                        </p>
                     </article>
 
                     <article class="feature-card reveal">
@@ -330,12 +476,12 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                 stroke-linejoin="round">
-                                <path
-                                    d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7 12 8 12s8-6.75 8-12c0-4.42-3.58-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
                             </svg>
                         </div>
-                        <h3>Link para o Google Maps</h3>
-                        <p>Adicione o endereço da sua página no perfil da empresa e facilite o acesso.</p>
+                        <h3>Botão Direto para WhatsApp</h3>
+                        <p>Atendimento instantâneo com mensagens personalizadas enviadas diretamente ao seu comercial.
+                        </p>
                     </article>
 
                     <article class="feature-card reveal reveal-delay-1">
@@ -346,8 +492,9 @@
                                 <path d="M13 2 3 14h8l-1 8 10-12h-8z" />
                             </svg>
                         </div>
-                        <h3>Entrega rápida</h3>
-                        <p>Página pronta e no ar em até 2 dias úteis após o envio das informações.</p>
+                        <h3>SEO & Meta Tags Otimizadas</h3>
+                        <p>Estruturado com as melhores práticas de SEO para sua empresa ser facilmente encontrada no
+                            Google.</p>
                     </article>
 
                     <article class="feature-card reveal reveal-delay-2">
@@ -359,76 +506,81 @@
                                 <circle cx="12" cy="12" r="10" />
                             </svg>
                         </div>
-                        <h3>Você só paga aprovando</h3>
-                        <p>Apenas R$50 de entrada. O restante só é pago depois que você aprovar o resultado.</p>
+                        <h3>Garantia de Aprovação (R$50 Entrada)</h3>
+                        <p>Você dá apenas R$50 de entrada para iniciar. O valor restante (R$150) só é pago quando você
+                            aprovar.</p>
                     </article>
                 </div>
             </div>
         </section>
 
         <!-- COMO FUNCIONA -->
-        <section id="como-funciona" class="section" aria-labelledby="como-funciona-title">
+        <section id="como-funciona" class="section section-soft" aria-labelledby="como-funciona-title">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">Processo</span>
-                    <h2 id="como-funciona-title" class="section-title">Como funciona</h2>
-                    <p class="section-subtitle">Simples, direto e sem burocracia — do primeiro contato ao site no ar.
+                    <span class="eyebrow">Etapas do Projeto</span>
+                    <h2 id="como-funciona-title" class="section-title">Como funciona o processo</h2>
+                    <p class="section-subtitle">Sem complicação nem perda de tempo. Do primeiro contato ao site online
+                        no seu domínio.
                     </p>
                 </div>
 
                 <ol class="steps-grid">
                     <li class="step-card reveal">
                         <span class="step-number">01</span>
-                        <h3>Conversa inicial</h3>
-                        <p>Você me conta sobre a empresa: produtos, serviços, fotos e formas de contato.</p>
+                        <h3>Envio de Materiais</h3>
+                        <p>Você me envia fotos dos produtos, informações da empresa, logo e dados de contato.
+                        </p>
                     </li>
                     <li class="step-card reveal reveal-delay-1">
                         <span class="step-number">02</span>
-                        <h3>Entrada de R$50</h3>
-                        <p>Confirma o início do desenvolvimento — garantia para as duas partes.</p>
+                        <h3>Entrada de R$ 50</h3>
+                        <p>Pagamento simbólico de entrada para dar início imediato ao desenvolvimento.</p>
                     </li>
                     <li class="step-card reveal reveal-delay-2">
                         <span class="step-number">03</span>
-                        <h3>Desenvolvimento</h3>
-                        <p>Eu crio sua landing page profissional em até 2 dias úteis.</p>
+                        <h3>Criação em 48 Horas</h3>
+                        <p>Construo a landing page de catálogo com design moderno e degradês de alta performance.</p>
                     </li>
                     <li class="step-card reveal reveal-delay-3">
                         <span class="step-number">04</span>
-                        <h3>Aprovação e entrega</h3>
-                        <p>Você revisa, aprova, paga o restante (R$150) e recebe o link pronto para o Google Maps.</p>
+                        <h3>Aprovação e Lançamento</h3>
+                        <p>Você avalia o resultado, solicita eventuais ajustes, quita os R$ 150 finais e colocamos no
+                            ar!</p>
                     </li>
                 </ol>
             </div>
         </section>
 
-        <!-- PORTFÓLIO -->
-        <section id="portfolio" class="section section-soft" aria-labelledby="portfolio-title">
+        <!-- PORTFÓLIO E CASOS REAIS -->
+        <section id="portfolio" class="section" aria-labelledby="portfolio-title">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">Portfólio</span>
-                    <h2 id="portfolio-title" class="section-title">Quem já confiou no meu trabalho</h2>
-                    <p class="section-subtitle">Um exemplo real de landing page entregue para negócio local.</p>
+                    <span class="eyebrow">Projetos Entregues</span>
+                    <h2 id="portfolio-title" class="section-title">Casos de Sucesso</h2>
+                    <p class="section-subtitle">Confira modelos e projetos reais desenvolvidos para empresas parceiras.
+                    </p>
                 </div>
 
                 <div class="portfolio-grid">
                     <a href="https://heide-fashion-hair.vercel.app/" target="_blank" rel="noopener"
                         class="portfolio-card portfolio-card-link reveal"
-                        aria-label="Ver a landing page da Heide Fashion Hair (abre em nova guia)">
+                        aria-label="Ver o site da Heide Fashion Hair (abre em nova guia)">
                         <div class="portfolio-card-preview"
                             style="background-image: url('./assets/images/heide-fashion-hair-logo.jpg')">
-                            <span class="portfolio-card-tag">Salão de Beleza</span>
+                            <span class="portfolio-card-tag">Salão de Beleza & Estética</span>
                         </div>
                         <div class="portfolio-card-body">
                             <h3>Heide Fashion Hair</h3>
-                            <p>Landing page para salão de beleza em Franca/SP, com apresentação de serviços,
-                                galeria, FAQ e contato direto via WhatsApp.</p>
+                            <p>Catálogo de serviços para salão de beleza com galeria de procedimentos, FAQ e agendamento
+                                direto via WhatsApp.</p>
                             <div class="portfolio-card-tags">
                                 <span>Responsivo</span>
-                                <span>WhatsApp</span>
-                                <span>SEO local</span>
+                                <span>Catálogo</span>
+                                <span>SEO Otimizado</span>
                             </div>
                             <span class="portfolio-card-visit">
-                                Ver site
+                                Acessar site ao vivo
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round" aria-hidden="true">
@@ -441,18 +593,18 @@
 
                     <article class="portfolio-card portfolio-card-cta reveal reveal-delay-1">
                         <div class="portfolio-card-body portfolio-card-body-cta">
-                            <h3>A próxima pode ser a sua empresa</h3>
-                            <p>Ainda não tem uma página para o seu negócio? Vamos colocar sua empresa no ar.</p>
-                            <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20uma%20landing%20page%20para%20minha%20empresa."
+                            <h3>Pronto para criar o catálogo da sua empresa?</h3>
+                            <p>Destaque seus produtos dos concorrentes com uma apresentação profissional sob medida.</p>
+                            <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20desenvolver%20o%20cat%C3%A1logo%20da%20minha%20empresa."
                                 target="_blank" rel="noopener" class="btn btn-primary">
-                                Quero a minha
+                                Iniciar Projeto no WhatsApp
                             </a>
                         </div>
                     </article>
                 </div>
 
                 <p class="portfolio-more">
-                    Veja mais projetos no meu portfólio:
+                    Conheça mais trabalhos no portfólio oficial:
                     <a href="https://alysson-januario-dev.vercel.app" target="_blank" rel="noopener">
                         alysson-januario-dev.vercel.app
                     </a>
@@ -460,8 +612,8 @@
             </div>
         </section>
 
-        <!-- SOBRE MIM -->
-        <section id="sobre" class="section" aria-labelledby="sobre-title">
+        <!-- SOBRE O DESENVOLVEDOR -->
+        <section id="sobre" class="section section-soft" aria-labelledby="sobre-title">
             <div class="container sobre-grid">
                 <div class="sobre-avatar reveal">
                     <div class="sobre-avatar-ring">
@@ -472,71 +624,86 @@
                 </div>
 
                 <div class="sobre-content reveal reveal-delay-1">
-                    <span class="eyebrow">Sobre mim</span>
+                    <span class="eyebrow">Especialista Responsável</span>
                     <h2 id="sobre-title" class="section-title section-title-center">Alysson de Oliveira Januário David
                     </h2>
                     <p class="sobre-text">
-                        Sou Desenvolvedor Backend Pleno na <strong>Luizalabs</strong>, onde crio sistemas de
-                        governança de dados e automações com IA usados por mais de 45 projetos internos.
+                        Desenvolvedor & Engenheiro de IA na <strong>Luizalabs</strong>, atuando no desenvolvimento de
+                        sistemas escaláveis e automações de alta performance.
                     </p>
                     <p class="sobre-text">
-                        Nas horas vagas, atuo como <strong>desenvolvedor web</strong> ajudando negócios locais
-                        a sair do Google Maps para uma página própria — profissional, rápida e pensada para
-                        transformar visitas em clientes.
+                        Como especialista em desenvolvimento web, ajuda empresas (PJ) a construírem presenças digitais
+                        impactantes com catálogos focados em conversão e experiência de usuário de nível internacional.
                     </p>
                     <ul class="sobre-list">
-                        <li>Full Stack: React, Next.js, Node.js, Python e Go</li>
-                        <li>Foco em performance, SEO e acessibilidade</li>
-                        <li>Entrega documentada e comunicação direta</li>
+                        <li>Stack moderna: React, HTML5/CSS3 Avançado, Next.js e Python</li>
+                        <li>Foco em velocidade de carregamento, SEO e acessibilidade</li>
+                        <li>Comunicação direta via WhatsApp e prazos pontuais</li>
                     </ul>
+                    <div class="sobre-social" style="margin-top: 1.5rem;">
+                        <a href="https://www.instagram.com/alysson.januario.dev" target="_blank" rel="noopener"
+                            class="instagram-link-pill" aria-label="Instagram: @alysson.januario.dev">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M17.5 6.5h.01" />
+                            </svg>
+                            Siga no Instagram: @alysson.januario.dev
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- OFERTA -->
-        <section id="oferta" class="section section-soft" aria-labelledby="oferta-title">
+        <!-- OFERTA DE INVESTIMENTO -->
+        <section id="oferta" class="section" aria-labelledby="oferta-title">
             <div class="container">
                 <div class="section-header">
                     <span class="eyebrow">Investimento</span>
-                    <h2 id="oferta-title" class="section-title">Um preço justo para começar a vender mais</h2>
-                    <p class="section-subtitle">Sem mensalidade, sem letras miúdas. Você só paga o restante quando
-                        aprovar.</p>
+                    <h2 id="oferta-title" class="section-title">Preço único e transparente para sua empresa</h2>
+                    <p class="section-subtitle">Sem mensalidades ou surpresas. Você só paga o valor total após aprovar o
+                        projeto final.</p>
                 </div>
 
                 <div class="pricing-card reveal">
                     <div class="pricing-card-header">
-                        <h3>Landing Page Profissional</h3>
+                        <h3>Site de Catálogo Digital Sob Medida</h3>
                         <div class="pricing-value">
                             <span class="pricing-currency">R$</span>
                             <span class="pricing-amount">200</span>
                         </div>
-                        <p class="pricing-entry">Apenas <strong>R$50</strong> de entrada para iniciar</p>
+                        <p class="pricing-entry">Entrada de apenas <strong>R$ 50</strong> para iniciar o desenvolvimento
+                        </p>
                     </div>
 
                     <ul class="pricing-list">
-                        <li>Página moderna, adaptada para celular, tablet e computador</li>
-                        <li>Apresentação da empresa, produtos e serviços</li>
-                        <li>Botões para WhatsApp, Instagram, telefone e localização</li>
-                        <li>Link pronto para adicionar ao Google Maps</li>
-                        <li>Entrega em até 2 dias úteis</li>
-                        <li>Restante pago apenas após aprovação</li>
+                        <li>Catálogo completo de produtos e serviços sob medida para sua marca</li>
+                        <li>Layout moderno em tom Azul & Cyan com degradês de alta qualidade</li>
+                        <li>Navegação 100% responsiva (Celular, Tablet e Desktop)</li>
+                        <li>Botão de pedido direto para o seu WhatsApp corporativo</li>
+                        <li>Otimização de SEO básica e velocidade máxima de carregamento</li>
+                        <li>Prazo rápido de entrega (até 48 horas úteis)</li>
+                        <li>Pagamento restante (R$150) realizado apenas após a sua aprovação</li>
                     </ul>
 
-                    <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20contratar%20minha%20landing%20page%20por%20R%24200."
+                    <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20contratar%20o%20site%20de%20cat%C3%A1logo%20por%20R%24200."
                         target="_blank" rel="noopener" class="btn btn-primary btn-lg pricing-cta">
-                        Iniciar meu projeto
+                        Iniciar Meu Projeto Agora
                     </a>
-                    <p class="pricing-note">Personalizações específicas podem ser orçadas à parte.</p>
+                    <p class="pricing-note">Empresas com catálogos extensos ou sistemas complexos podem solicitar
+                        orçamento sob medida.</p>
                 </div>
             </div>
         </section>
 
         <!-- FAQ -->
-        <section id="faq" class="section" aria-labelledby="faq-title">
+        <section id="faq" class="section section-soft" aria-labelledby="faq-title">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">Dúvidas frequentes</span>
-                    <h2 id="faq-title" class="section-title">Perguntas que você pode ter</h2>
+                    <span class="eyebrow">Perguntas Frequentes</span>
+                    <h2 id="faq-title" class="section-title">Dúvidas comuns sobre o serviço</h2>
                 </div>
 
                 <div class="faq-list">
@@ -550,14 +717,15 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <p>Você paga R$50 de entrada para iniciar o desenvolvimento. O restante (R$150) só é
-                                pago depois que você visualizar e aprovar a página pronta.</p>
+                            <p>Você realiza uma entrada de R$ 50 via Pix para confirmar o início. O restante (R$ 150) só
+                                é pago quando você visualizar o catálogo pronto no navegador e aprovar 100% o resultado.
+                            </p>
                         </div>
                     </div>
 
                     <div class="faq-item reveal">
                         <button class="faq-question" aria-expanded="false">
-                            <span>Quanto tempo demora a entrega?</span>
+                            <span>Em quanto tempo recebo o site pronto?</span>
                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -565,14 +733,14 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <p>Até 2 dias úteis, contando a partir do momento em que você me envia as
-                                informações da empresa e confirma a entrada.</p>
+                            <p>Em até 48 horas úteis após o envio das informações básicas da sua empresa (fotos,
+                                produtos, dados de contato e cores da marca).</p>
                         </div>
                     </div>
 
                     <div class="faq-item reveal">
                         <button class="faq-question" aria-expanded="false">
-                            <span>Preciso já ter domínio ou hospedagem?</span>
+                            <span>Preciso ter domínio (ex: minhaempresa.com.br) registrado?</span>
                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -580,14 +748,15 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <p>Não. Eu entrego a página pronta com um link para uso imediato. Se quiser um
-                                domínio próprio, te oriento sobre as melhores opções.</p>
+                            <p>Não é obrigatório. Entregamos o site pronto funcionando com um link direto. Caso queira
+                                registrar um domínio próprio (ex: suaempresa.com.br), ajudamos a configurar sem nenhum
+                                custo extra.</p>
                         </div>
                     </div>
 
                     <div class="faq-item reveal">
                         <button class="faq-question" aria-expanded="false">
-                            <span>Posso pedir alterações depois da entrega?</span>
+                            <span>O site funciona bem no celular?</span>
                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -595,14 +764,15 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <p>Ajustes de texto e imagem antes da aprovação final estão inclusos. Mudanças
-                                estruturais após a entrega podem ser orçadas separadamente.</p>
+                            <p>Sim! Todos os nossos catálogos são desenvolvidos com tecnologia mobile-first, garantindo
+                                que o seu cliente consiga visualizar os produtos perfeitamente em qualquer smartphone.
+                            </p>
                         </div>
                     </div>
 
                     <div class="faq-item reveal">
                         <button class="faq-question" aria-expanded="false">
-                            <span>Como essa página me ajuda no Google Maps?</span>
+                            <span>Como os clientes entram em contato após escolherem o produto?</span>
                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -610,9 +780,8 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <p>Você adiciona o link da sua página no campo de site do seu perfil no Google Maps
-                                / Google Meu Negócio, dando mais credibilidade e facilitando o contato de quem
-                                encontra sua empresa por lá.</p>
+                            <p>Cada item do catálogo conta com um botão direto que abre o WhatsApp da sua empresa com
+                                uma mensagem pré-formatada citando o produto de interesse do cliente.</p>
                         </div>
                     </div>
                 </div>
@@ -622,11 +791,11 @@
         <!-- CTA FINAL -->
         <section id="cta-final" class="section cta-final" aria-labelledby="cta-final-title">
             <div class="container cta-final-inner">
-                <h2 id="cta-final-title">Vamos colocar sua empresa no ar?</h2>
-                <p>Fale comigo agora pelo WhatsApp e receba sua landing page em até 2 dias úteis.</p>
-                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20uma%20landing%20page%20para%20minha%20empresa."
+                <h2 id="cta-final-title">Pronto para colocar o catálogo da sua empresa no ar?</h2>
+                <p>Fale comigo agora pelo WhatsApp e garanta a entrega da sua página em até 48 horas úteis.</p>
+                <a href="https://wa.me/5516991753984?text=Ol%C3%A1%2C%20Alysson%21%20Quero%20o%20cat%C3%A1logo%20digital%20para%20minha%20empresa."
                     target="_blank" rel="noopener" class="btn btn-primary btn-lg">
-                    Falar no WhatsApp agora
+                    Falar com Alysson no WhatsApp
                 </a>
             </div>
         </section>
@@ -641,22 +810,24 @@
                     decoding="async">
                 <div>
                     <p class="footer-name">Alysson de Oliveira Januário David</p>
-                    <p class="footer-role">Desenvolvedor Web · Franca/SP</p>
+                    <p class="footer-role">Desenvolvedor & Engenheiro de IA</p>
                 </div>
             </div>
 
             <div class="footer-links">
                 <a href="https://wa.me/5516991753984" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://www.instagram.com/alysson.januario.dev" target="_blank" rel="noopener">Instagram</a>
                 <a href="mailto:alyssonojanuario@gmail.com">E-mail</a>
                 <a href="https://www.linkedin.com/in/alysson-januario-dev" target="_blank" rel="noopener">LinkedIn</a>
                 <a href="https://github.com/dev-januario" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://alysson-januario-dev.vercel.app" target="_blank" rel="noopener">Portfólio</a>
             </div>
 
-            <p class="footer-copy">&copy; <span id="year"></span> Alysson Januário. Todos os direitos reservados.</p>
+            <p class="footer-copy">&copy; <span id="year"></span> Alysson de Oliveira Januário David. Todos os direitos
+                reservados.</p>
 
             <!-- Créditos Obrigatórios -->
-            <div class="footer-dev-credit">
+            <div class="footer-dev-credit" style="margin-top: -20px;">
                 Desenvolvido por <a href="https://wa.me/+5516991753984" target="_blank">Alysson de Oliveira Januário
                     David</a>
             </div>
