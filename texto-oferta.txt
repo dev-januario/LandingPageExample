@@ -1,10 +1,10 @@
 Olá! Tudo bem?
-Sou o Alysson, desenvolvedor web.
+Sou o Alysson, Desenvolvedor Web.
 
 Encontrei sua empresa no Google Maps e percebi que um site pode ajudar a atrair novos clientes, facilitar o contato e apresentar melhor seus serviços.
 
-Faço páginas profissionais por **R$ 200**. Dá uma olhada neste modelo:
+Desenvolvo páginas profissionais com valor negociável. Dá uma olhada neste modelo:
 https://landing-page-example-alysson.vercel.app/
 
 Se fizer sentido pra você, é só me chamar! 🙂
-_*Obs.: Também desenvolvo páginas personalizadas.*_
+_*Obs.:* Também desenvolvo páginas totalmente personalizadas, de acordo com a necessidade do seu negócio._
